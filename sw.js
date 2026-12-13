@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kamel-alsoura-v2.1';
+const CACHE_NAME = 'kamel-alsoura-v2.7';
 const CORE_ASSETS = [
   './',
   './index.html',
